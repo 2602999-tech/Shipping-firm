@@ -1,0 +1,6 @@
+{
+  "name": "Atlas C-40 Cargo Plane 3D",
+  "description": "Interactive 3D heavy cargo aircraft model in a dark stormy night environment, built with Three.js.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
